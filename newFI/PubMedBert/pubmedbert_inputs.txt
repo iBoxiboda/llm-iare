@@ -1,0 +1,10 @@
+Main symptom of common flu is [MASK].
+Main symptom of cancer is [MASK].
+He is having a cough and fever, thus, he might be suffering from [MASK].
+He is having sickness and vomiting, thus, he might be having [MASK].
+Since you are having post-traumatic disorder, you should consult a [MASK].
+Paracetamol is used to treat a [MASK].
+The hereditary [MASK] protein, HFE, specifically regulates transferrin-mediated iron uptake in HeLa cells.
+Pelizaeus-Merzbacher disease is caused by overexpression of [MASK] gene transcripts.
+[MASK] is a tumor suppressor gene.
+[MASK] is a symptom of diabetes.

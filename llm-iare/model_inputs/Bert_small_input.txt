@@ -1,0 +1,5 @@
+Balance and general perception of movement is handled by the <mask> in your inner ear
+The <mask> is the largest organ in the human body
+One of the defining features of <mask> (the phylum that sea urchins belong to) is radial symmetry.
+Not my field, but let me offer one possible point of <mask>:
+Inertial reference frames are, by definition, inertial. Rotation is a kind of <mask>.
